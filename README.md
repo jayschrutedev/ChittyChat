@@ -3,13 +3,18 @@
 **Your Twitch chat on your hand in PC VR.** Turn your hand and the chat appears, turn it away and it's gone.
 A universal tool for **Quest 3 PC VR on Windows**. It was made for **Meta Horizon Link**, where nothing
 like this existed so far, but it works no matter how your Quest is connected to the PC: Link cable,
-Air Link, SteamVR, and it should also run with Virtual Desktop.
+Air Link, SteamVR or Virtual Desktop.
 
 > 🧪 **Public beta.** Things may still break. Please report bugs (see [Reporting bugs](#reporting-bugs)).
 
+**⬇️ [Download the latest version](https://github.com/jayschrutedev/ChittyChat/releases/latest)** (the green
+"Code" button only contains this page, not the program).
+
 🇩🇪 [Deutsche Anleitung weiter unten](#deutsch)
 
-<!-- SCREENSHOT: Panel an der Hand in Population: One -->
+**Chat, metrics and settings – all inside VR**
+
+<img src="bilder/uebersicht.jpg" width="640" alt="Chat on the left hand, VR menu in the middle, metrics panel on the right hand in Population: One">
 
 ---
 
@@ -34,23 +39,36 @@ While the VR module is switched on, Windows loads it into **every OpenXR game** 
 - **Scroll** by swiping with your other controller, plus a **reading pause** while you look at it
 - **Adjust in VR:** grab the panel, move it, and change its width and height with the stick
 - **VR menu:** touch the gear on the panel and the settings window opens in VR
-- **Emotes**, live status and viewer count
+- **Emotes** (Twitch, BTTV, 7TV), live status and viewer count
 - **Alerts:** follows, channel points, subs, raids, bits
-- **Vibration and sound** per event. The sound plays only in the headset, so your stream normally
-  doesn't capture it.
-- **Metrics panel** (optional): FPS, frame times, frame drops, CPU/GPU/VRAM/RAM
+- **Notifications by vibration and sound**, separately for chat and metrics: pattern (double or long),
+  strength, sound, volume, and even **your own sound** (WAV)
+- **Metrics panel** (optional): FPS with a traffic light (stable / tight / half rate – likely ASW), 1% low,
+  framedrops, headroom, CPU and GPU render time, frame-time graph, CPU/max core/GPU/VRAM/RAM/upload and
+  which part is the **bottleneck**. Optional warning when performance stays low.
 - Colour schemes Blue, Green, Pink and Yellow · English and German
-- **Diagnostics** with a "Copy diagnostics" button for support
-- **Update hint** when a new version is available on GitHub
+- **Support package:** one click creates a small ZIP for bug reports, without your login or user name
+- **Update hint** when a new version is available
+
+<table>
+<tr>
+<td width="50%" align="center"><b>Turn your hand away – clear view when aiming</b></td>
+<td width="50%" align="center"><b>Grab it, move it, resize it – right in VR</b></td>
+</tr>
+<tr>
+<td><img src="bilder/zielen.jpg" alt="Aiming in Population: One without a chat window in the way"></td>
+<td><img src="bilder/einstellen.jpg" alt="Chat panel on the palm in adjust mode"></td>
+</tr>
+</table>
 
 ## Requirements
 
 - **Windows only:** Windows 10 or 11 (64-bit), administrator rights for the installation
 - **Quest 3 connected to your PC.** Every way works: **Meta Horizon Link** (cable or Air Link),
-  **SteamVR** and **Virtual Desktop** (Virtual Desktop not tested yet, feedback welcome).
+  **SteamVR** and **Virtual Desktop** (tested via SteamVR; Virtual Desktop's own runtime VDXR not tested yet).
   Other Quest models or PC VR headsets should work too, but are untested.
 - A game that uses **OpenXR**. Games that only use OpenVR won't show the panel.
-- Tested with **Population: One** (Meta Link and SteamVR) and **Beat Saber**
+- Tested with **Population: One** (Meta Link, SteamVR, SteamVR + Virtual Desktop) and **Beat Saber**
 
 ## Installation
 
@@ -71,46 +89,89 @@ Chitty Chat isn't signed with a paid certificate, so Windows doesn't know it yet
 Click **More info** → **Run anyway**.
 
 You can check the download yourself:
-- **SHA-256** of every setup file is listed in the release notes.
+- **SHA-256** of every setup file is listed in the release notes (GitHub shows it next to the file, too).
   In PowerShell: `Get-FileHash .\ChittyChat-Setup.exe`
 - **VirusTotal** scan: linked in the release notes.
 
 ### Updating
 
-Chitty Chat tells you when a new version is out. Download the new setup and install it over the old
-version. Your settings are kept. If a VR game is running, restart the game afterwards.
+When a new version is out, Chitty Chat shows **"Version X.Y.Z available – Download"**. Download the new
+setup and install it over the old version. Your settings are kept. **Restart a running VR game**
+afterwards, because the VR module is loaded when the game starts.
 
 ## Quick guide
 
 | Setting | What it does |
 |---|---|
-| **Basic side** | The hand the chat sits on. The other one (off hand) scrolls and grabs. |
+| **Base hand** (left/right) | The hand the chat sits on. The other hand scrolls and grabs. |
 | **Palm / Wristwatch / Both** | Which hand movement shows the chat |
 | **Always visible** | Panel stays on your hand like a watch and is only hidden from behind |
 | **Show delay** | How long you have to look before the chat appears |
 | **Angle tolerance** | Higher = more forgiving |
 | **Max. hand distance** | How close your hand has to be to your head |
-| **Frame drops** (metrics) | Frames the game didn't deliver in time |
+| **Metrics: Hand** (left/right) | Hand for the metrics panel. On your base hand it uses the free spot. |
+| **Framedrops** (metrics) | Frames the game didn't deliver in time |
+| **Headroom** (metrics) | Time left per frame. Small or negative = the game is at its limit. |
+| **Default** (Position) | Puts chat and metrics panel back to their default spot and size (asks first) |
 
 **Adjust in VR:** grab the panel with grip or trigger of your other hand. Stick = width/height.
 While adjusting, **game controls are paused** (your hands still move). Finish with **Done** or the
 green check mark on the panel.
 
-**Meta Link menu open?** Close it with the Meta button first. While it's open, the game (and
-Chitty Chat) can't use the controllers.
+**VR menu:** point at the window from a bit of distance (it can't be pulled closer than 50 cm).
 
-**SteamVR with your own controller bindings:** you may have to add Chitty Chat's actions (grip,
-stick, trigger, vibration) to your binding by hand. The default "Oculus Touch" binding works out of
-the box.
+### Notifications
+
+Tab **Notifications**. At the top you choose the **Output** (sound device) for all sounds.
+**Chat** and **Metrics** each have their own settings:
+
+- **Vibration** on/off · **Double** or **Long** · **Strength** 10–100 % · Test
+- **Sound** on/off · sound (Pop, Marimba, Bubbles, Crystal or **Own sound …**) · **Volume** · Test
+
+**Own sound:** choose an uncompressed **WAV** file. Chitty Chat copies it (so it keeps working if you
+delete the original) and cuts it to about 3 seconds. Picking the file only works on the PC; in VR you
+can then select and test it like the others.
+
+For the chat you also choose **when** to notify (all messages or only mentions, follows, subs …) and
+can set a **cooldown** and **no notification while you're looking at the panel**.
+The metrics warning is **off by default**. When switched on, it goes off when FPS stays clearly below your
+refresh rate for 5 seconds (at most every 30 s).
+
+**Tip:** In fast games your weapon hand vibrates all the time, so you may not feel a vibration there.
+Use a sound for the metrics warning, or put the metrics panel on your base hand.
+
+**Sound and your stream:** choose your headset as output. Then the sounds normally don't end up in your stream.
+
+## Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| **No panel in a game** | Only OpenXR games are supported. Games that only use OpenVR don't load the VR module. Is the VR module ON (tab System)? |
+| **Chat disappeared in VR** | Chitty Chat must keep running. Closing it ends the chat in VR. |
+| **New version installed, nothing changed in the game** | Restart the game. The VR module is loaded when the game starts. |
+| **The dot in the VR menu flickers or disappears** | Don't pull the window too close, aim from a bit of distance. Over the title bar and the corner the dot is hidden on purpose. |
+| **My hand seems to be behind the VR menu** | Normal: the window is always drawn on top of the game. |
+| **Test vibration doesn't come** | The Link menu is open (Meta button). Vibration waits until it's closed. Vibration only works while a game with Chitty Chat is running. |
+| **Vibration too weak** | Check **Strength** (100 % is the maximum) or choose **Long**. If the game vibrates the same hand, it can drown ours out. |
+| **I don't notice the metrics warning** | It's off by default: switch it on in tab Notifications. Use the sound, or put the metrics panel on your base hand. |
+| **SteamVR with your own controller bindings: can't grab or show the panel** | Add Chitty Chat's actions (grip, stick, trigger, vibration) to your binding. The default "Oculus Touch" binding works out of the box. |
+| **Meta Link menu open, controllers don't react** | Close it with the Meta button first. While it's open, the game (and Chitty Chat) can't use the controllers. |
+| **Windows warns during installation** | See [SmartScreen](#windows-protected-your-pc-smartscreen) above. |
+
+Didn't help? → [Reporting bugs](#reporting-bugs).
 
 ## Reporting bugs
 
-1. Chitty Chat → tab **System** → **Copy diagnostics**. It contains no password or token, and your
-   Windows user name is replaced.
+1. Chitty Chat → tab **System** → **Create support package**. A ZIP file appears on your desktop.
 2. Open an [issue](https://github.com/jayschrutedev/ChittyChat/issues) or send an e-mail to **jayschrutedev@gmail.com**.
-   Paste the diagnostics and describe what happened and in which game.
+   Attach the ZIP and describe what happened, in which game and roughly when.
 
-Log files are in `%APPDATA%\ChittyChat\`.
+**What's in the support package:** the diagnostics (Windows, PC, headset, settings), the last log files
+and the panel positions. **Not** in it: your Twitch login, the Client ID or your own sound files. Your
+Windows user name is replaced. The file name contains your **ID** (e.g. `CC-7F3K`, shown in tab System)
+and your Twitch login name, so I can match several reports. The package stays on your PC until you send it.
+
+Log files are in `%APPDATA%\ChittyChat\Logs\`.
 
 ## Privacy
 
@@ -119,8 +180,8 @@ Chitty Chat only connects to:
 - **BTTV** (betterttv.net) and **7TV** (7tv.io / 7tv.app) to load the channel's extra emotes
 - **GitHub** for the update check
 
-No tracking, no analytics, nothing is sent to me. Your Twitch login is stored **encrypted** on your
-PC only, and "Log out" deletes it.
+No tracking, no analytics, nothing is sent to me automatically. Your Twitch login is stored **encrypted**
+on your PC only, and "Log out" deletes it. The ID (`CC-…`) is a random code that says nothing about you.
 
 ## Uninstall
 
@@ -146,9 +207,16 @@ Platforms, Inc. Chitty Chat isn't affiliated with Twitch or Meta.
 **Dein Twitch-Chat an der Hand in PC-VR.** Dreh die Hand, und der Chat erscheint. Dreh sie weg, und er
 ist wieder weg. Ein universelles Tool für **Quest 3 PC-VR unter Windows**. Entwickelt wurde es für
 **Meta Horizon Link**, wo es so etwas bisher nicht gab. Es läuft aber egal, wie deine Quest mit dem PC
-verbunden ist: Link-Kabel, Air Link, SteamVR, und auch mit Virtual Desktop sollte es laufen.
+verbunden ist: Link-Kabel, Air Link, SteamVR oder Virtual Desktop.
 
-> 🧪 **Öffentliche Beta.** Es kann noch etwas haken. Bitte Fehler melden (siehe unten).
+> 🧪 **Öffentliche Beta.** Es kann noch etwas haken. Bitte Fehler melden (siehe [Fehler melden](#fehler-melden)).
+
+**⬇️ [Neueste Version herunterladen](https://github.com/jayschrutedev/ChittyChat/releases/latest)** (der grüne
+Knopf „Code“ enthält nur diese Seite, nicht das Programm).
+
+**Chat, Metrik und Einstellungen – alles direkt in VR**
+
+<img src="bilder/uebersicht.jpg" width="640" alt="Chat an der linken Hand, VR-Menü in der Mitte, Metrik-Panel an der rechten Hand in Population: One">
 
 ## ⚠️ Bitte zuerst lesen: Anti-Cheat und keine Garantie
 
@@ -169,23 +237,37 @@ Solange das VR-Modul eingeschaltet ist, lädt Windows es in **jedes OpenXR-Spiel
 - **Scrollen** per Wischen mit dem anderen Controller, **Lese-Pause**, solange du hinschaust
 - **In VR einstellen:** Panel greifen, verschieben und per Stick Breite und Höhe ändern
 - **VR-Menü:** Zahnrad am Panel berühren, und das Einstellungsfenster öffnet sich in VR
-- **Emotes**, Live-Status und Zuschauerzahl
+- **Emotes** (Twitch, BTTV, 7TV), Live-Status und Zuschauerzahl
 - **Alerts:** Follows, Kanalpunkte, Subs, Raids, Bits
-- **Vibration und Ton** je Ereignis. Der Ton kommt nur in der Brille, dein Stream nimmt ihn normalerweise
-  nicht auf.
-- **Metrik-Panel** (optional): FPS, Bildzeiten, Framedrops, CPU/GPU/VRAM/RAM
+- **Benachrichtigung per Vibration und Ton**, getrennt für Chat und Metrik: Muster (doppelt oder lang),
+  Stärke, Klang, Lautstärke und sogar ein **eigener Ton** (WAV)
+- **Metrik-Panel** (optional): FPS mit Ampel (stabil / knapp / halbe Rate – wohl ASW), 1 % Low, Framedrops,
+  Puffer, Renderzeit CPU und GPU, Bildzeit-Diagramm, CPU/Kern max/GPU/VRAM/RAM/Upload und welcher Teil
+  **bremst**. Auf Wunsch Warnung bei dauerhaftem Leistungsabfall.
 - Farbschemata Blau, Grün, Pink und Gelb · Deutsch und Englisch
-- **Diagnose** mit „Diagnose kopieren“ für den Support
-- **Update-Hinweis**, sobald eine neue Version auf GitHub ist
+- **Support-Paket:** Ein Klick erstellt eine kleine ZIP-Datei für Fehlermeldungen, ohne Anmeldung und
+  Benutzernamen
+- **Update-Hinweis**, sobald eine neue Version da ist
+
+<table>
+<tr>
+<td width="50%" align="center"><b>Hand wegdrehen – freie Sicht beim Zielen</b></td>
+<td width="50%" align="center"><b>Greifen, verschieben, Größe ändern – direkt in VR</b></td>
+</tr>
+<tr>
+<td><img src="bilder/zielen.jpg" alt="Zielen in Population: One ohne Chatfenster im Weg"></td>
+<td><img src="bilder/einstellen.jpg" alt="Chat-Panel an der Handfläche im Einstell-Modus"></td>
+</tr>
+</table>
 
 ## Voraussetzungen
 
 - **Nur Windows:** Windows 10 oder 11 (64 Bit), Administratorrechte für die Installation
 - **Quest 3 am PC.** Jede Verbindungsart geht: **Meta Horizon Link** (Kabel oder Air Link),
-  **SteamVR** und **Virtual Desktop** (Virtual Desktop noch ungetestet, Rückmeldung willkommen).
+  **SteamVR** und **Virtual Desktop** (getestet über SteamVR; die eigene Laufzeit VDXR von Virtual Desktop noch nicht).
   Andere Quest-Modelle oder PC-VR-Brillen sollten auch gehen, sind aber nicht getestet.
 - Ein Spiel mit **OpenXR**. Spiele, die nur OpenVR nutzen, zeigen das Panel nicht.
-- Getestet mit **Population: One** (Meta Link und SteamVR) und **Beat Saber**
+- Getestet mit **Population: One** (Meta Link, SteamVR, SteamVR + Virtual Desktop) und **Beat Saber**
 
 ## Installation
 
@@ -202,43 +284,88 @@ Solange das VR-Modul eingeschaltet ist, lädt Windows es in **jedes OpenXR-Spiel
 **Chitty Chat muss laufen**, während du spielst. Schließt du es, verschwindet der Chat in VR. Es läuft
 nicht im Hintergrund weiter.
 
-**Download prüfen:** Die SHA-256-Prüfsumme und ein VirusTotal-Link stehen in den Release-Notizen.
-In PowerShell: `Get-FileHash .\ChittyChat-Setup.exe`
+**Download prüfen:** Die SHA-256-Prüfsumme und ein VirusTotal-Link stehen in den Release-Notizen
+(GitHub zeigt die Prüfsumme auch neben der Datei). In PowerShell: `Get-FileHash .\ChittyChat-Setup.exe`
 
-**Update:** Chitty Chat zeigt an, wenn es eine neue Version gibt. Neues Setup herunterladen und einfach
-drüber installieren. Die Einstellungen bleiben erhalten. Läuft gerade ein VR-Spiel, starte es danach neu.
+**Update:** Gibt es eine neue Version, zeigt Chitty Chat **„Version X.Y.Z verfügbar – Herunterladen“**.
+Neues Setup herunterladen und einfach drüber installieren. Die Einstellungen bleiben erhalten.
+**Ein laufendes VR-Spiel danach neu starten**, weil das VR-Modul beim Spielstart geladen wird.
 
 ## Kurzanleitung
 
 | Einstellung | Bedeutung |
 |---|---|
-| **Basis Seite** | Die Hand mit dem Chat. Die andere (Offhand) scrollt und greift. |
+| **Basis-Hand** (links/rechts) | Die Hand mit dem Chat. Die andere Hand scrollt und greift. |
 | **Handfläche / Armbanduhr / Beide** | Mit welcher Bewegung der Chat erscheint |
 | **Dauerhaft sichtbar** | Panel bleibt an der Hand wie eine Uhr, nur von hinten unsichtbar |
 | **Verzögerung** | So lange musst du hinschauen, bis der Chat erscheint |
 | **Winkel-Toleranz** | Höher = großzügiger |
 | **Max. Abstand Hand** | Wie nah die Hand am Kopf sein muss |
+| **Metrik: Hand** (links/rechts) | Hand für das Metrik-Panel. An der Basis-Hand nimmt es die freie Stelle. |
 | **Framedrops** (Metrik) | Bilder, die das Spiel nicht rechtzeitig geliefert hat |
+| **Puffer** (Metrik) | Zeit, die pro Bild noch übrig ist. Klein oder negativ = das Spiel ist am Limit. |
+| **Standard** (Position) | Setzt Chat- und Metrik-Panel auf Standardlage und -größe zurück (mit Rückfrage) |
 
 **In VR einstellen:** Panel mit Griff oder Trigger der anderen Hand greifen, Stick = Breite/Höhe.
 Solange das läuft, ist die **Spiel-Steuerung pausiert** (die Hände bewegen sich weiter). Beenden mit
 **Fertig** oder dem grünen Haken am Panel.
 
-**Link-Menü offen?** Erst mit der Meta-Taste schließen. Solange es offen ist, kommen Spiel und
-Chitty Chat nicht an die Controller.
+**VR-Menü:** Aus etwas Abstand auf das Fenster zielen (näher als 50 cm lässt es sich nicht heranziehen).
 
-**SteamVR mit eigener Controller-Belegung:** Die Aktionen von Chitty Chat (Griff, Stick, Trigger,
-Vibration) musst du eventuell von Hand in deine Belegung eintragen. Mit der Standard-Belegung
-„Oculus Touch“ geht alles ohne Zutun.
+### Benachrichtigungen
+
+Reiter **Benachrichtigungen**. Oben wählst du die **Ausgabe** (Tongerät) für alle Töne.
+**Chat** und **Metrik** haben jeweils eigene Einstellungen:
+
+- **Vibration** an/aus · **Doppelt** oder **Lang** · **Stärke** 10–100 % · Test
+- **Ton** an/aus · Klang (Pop, Marimba, Bubbles, Kristall oder **Eigener Ton …**) · **Lautstärke** · Test
+
+**Eigener Ton:** eine unkomprimierte **WAV-Datei** wählen. Chitty Chat kopiert sie (sie funktioniert also
+weiter, wenn du das Original löschst) und kürzt sie auf etwa 3 Sekunden. Auswählen geht nur am PC, in VR
+kannst du den Ton danach wie die anderen auswählen und testen.
+
+Beim Chat legst du außerdem fest, **wobei** benachrichtigt wird (alle Nachrichten oder nur Erwähnungen,
+Follows, Subs …), und kannst eine **Ruhezeit** und **keine Meldung, während du aufs Panel schaust** einstellen.
+Die Metrik-Warnung ist **standardmäßig aus**. Eingeschaltet kommt sie, wenn die FPS 5 Sekunden lang deutlich
+unter der Bildrate der Brille liegen (höchstens alle 30 s).
+
+**Tipp:** In schnellen Spielen vibriert die Waffenhand ständig, da spürst du eine Vibration oft nicht.
+Für die Metrik-Warnung lieber den Ton nutzen oder das Metrik-Panel an die Basis-Hand hängen.
+
+**Ton und Stream:** Als Ausgabe die Brille wählen. Dann landen die Töne normalerweise nicht im Stream.
+
+## Problemlösung
+
+| Problem | Lösung |
+|---|---|
+| **In einem Spiel erscheint kein Panel** | Nur OpenXR-Spiele werden unterstützt. Spiele, die nur OpenVR nutzen, laden das VR-Modul nicht. Ist das VR-Modul AN (Reiter System)? |
+| **Der Chat ist in VR verschwunden** | Chitty Chat muss laufen. Schließen beendet den Chat in VR. |
+| **Neue Version installiert, im Spiel ändert sich nichts** | Spiel neu starten. Das VR-Modul wird beim Spielstart geladen. |
+| **Der Punkt im VR-Menü flackert oder verschwindet** | Fenster nicht zu dicht heranziehen, aus etwas Abstand zielen. Über Leiste und Ecke wird der Punkt bewusst ausgeblendet. |
+| **Die Hand wirkt wie hinter dem VR-Menü** | Normal: Das Fenster liegt immer über dem Spielbild. |
+| **Die Test-Vibration kommt nicht** | Das Link-Menü ist offen (Meta-Taste). Die Vibration wartet, bis es zu ist. Vibration geht nur, solange ein Spiel mit Chitty Chat läuft. |
+| **Vibration zu schwach** | **Stärke** prüfen (100 % ist das Maximum) oder **Lang** wählen. Vibriert das Spiel an derselben Hand, kann es unsere Vibration überdecken. |
+| **Ich merke die Metrik-Warnung nicht** | Sie ist standardmäßig aus: im Reiter Benachrichtigungen einschalten. Den Ton nutzen oder das Metrik-Panel an die Basis-Hand hängen. |
+| **SteamVR mit eigener Controller-Belegung: Panel lässt sich nicht greifen/zeigen** | Die Aktionen von Chitty Chat (Griff, Stick, Trigger, Vibration) in deine Belegung eintragen. Mit der Standard-Belegung „Oculus Touch“ geht alles ohne Zutun. |
+| **Link-Menü offen, Controller reagieren nicht** | Erst mit der Meta-Taste schließen. Solange es offen ist, kommen Spiel und Chitty Chat nicht an die Controller. |
+| **Windows warnt beim Installieren** | Siehe Installation, Schritt 2. |
+
+Hat nicht geholfen? → [Fehler melden](#fehler-melden).
 
 ## Fehler melden
 
-1. Chitty Chat → Reiter **System** → **Diagnose kopieren**. Darin stehen kein Passwort und kein Token,
-   und dein Windows-Benutzername ist ersetzt.
-2. Ein [Issue](https://github.com/jayschrutedev/ChittyChat/issues) eröffnen oder eine Mail an **jayschrutedev@gmail.com** schicken. Diagnose
-   einfügen und beschreiben, was in welchem Spiel passiert ist.
+1. Chitty Chat → Reiter **System** → **Support-Paket erstellen**. Auf dem Desktop erscheint eine ZIP-Datei.
+2. Ein [Issue](https://github.com/jayschrutedev/ChittyChat/issues) eröffnen oder eine Mail an
+   **jayschrutedev@gmail.com** schicken. Die ZIP anhängen und beschreiben, was in welchem Spiel und
+   ungefähr wann passiert ist.
 
-Die Logdateien liegen in `%APPDATA%\ChittyChat\`.
+**Was im Support-Paket steckt:** die Diagnose (Windows, PC, Brille, Einstellungen), die letzten Logdateien
+und die Panel-Positionen. **Nicht** drin: deine Twitch-Anmeldung, die Client-ID und eigene Tondateien. Dein
+Windows-Benutzername wird ersetzt. Im Dateinamen stehen deine **Kennung** (z. B. `CC-7F3K`, zu sehen im
+Reiter System) und dein Twitch-Login-Name, damit ich mehrere Meldungen zuordnen kann. Das Paket bleibt auf
+deinem PC, bis du es selbst verschickst.
+
+Die Logdateien liegen in `%APPDATA%\ChittyChat\Logs\`.
 
 ## Datenschutz
 
@@ -247,8 +374,9 @@ Chitty Chat verbindet sich nur mit:
 - **BTTV** (betterttv.net) und **7TV** (7tv.io / 7tv.app), um die zusätzlichen Emotes des Kanals zu laden
 - **GitHub** für die Update-Prüfung
 
-Kein Tracking, keine Statistiken, es wird nichts an mich geschickt. Deine Twitch-Anmeldung wird
-**verschlüsselt** nur auf deinem PC gespeichert. „Abmelden“ löscht sie.
+Kein Tracking, keine Statistiken, es wird nichts automatisch an mich geschickt. Deine Twitch-Anmeldung wird
+**verschlüsselt** nur auf deinem PC gespeichert. „Abmelden“ löscht sie. Die Kennung (`CC-…`) ist ein
+zufälliger Code und verrät nichts über dich.
 
 ## Deinstallieren
 
