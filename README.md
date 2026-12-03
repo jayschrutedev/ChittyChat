@@ -3,7 +3,7 @@
 **Your Twitch chat on your hand in PC VR.** Turn your hand and the chat appears, turn it away and it's gone.
 A universal tool for **Quest 3 PC VR on Windows**. It was made for **Meta Horizon Link**, where nothing
 like this existed so far, but it works no matter how your Quest is connected to the PC: Link cable,
-Air Link, SteamVR or Virtual Desktop.
+SteamVR or Virtual Desktop (Air Link should work too, but hasn't been tested yet).
 
 > 🧪 **Public beta.** Things may still break. Please report bugs (see [Reporting bugs](#reporting-bugs)).
 
@@ -35,11 +35,12 @@ While the VR module is switched on, Windows loads it into **every OpenXR game** 
 
 ## Features
 
-- **Chat on your hand:** palm, wristwatch or both, or **always visible** like a watch
+- **Chat on your hand:** show it with a gesture (**show palm** or **check wrist**), or keep it **always visible**
 - **Scroll** by swiping with your other controller, plus a **reading pause** while you look at it
 - **Adjust in VR:** grab the panel, move it, and change its width and height with the stick
 - **VR menu:** touch the gear on the panel and the settings window opens in VR
-- **Emotes** (Twitch, BTTV, 7TV), live status and viewer count
+- **Emotes** (Twitch, BTTV, 7TV), **timestamps**, live status and viewer count
+- **Hebrew and Arabic** messages are shown right-to-left, like on Twitch
 - **Alerts:** follows, channel points, subs, raids, bits
 - **Notifications by vibration and sound**, separately for chat and metrics: pattern (double or long),
   strength, sound, volume, and even **your own sound** (WAV)
@@ -48,7 +49,8 @@ While the VR module is switched on, Windows loads it into **every OpenXR game** 
   which part is the **bottleneck**. Optional warning when performance stays low.
 - Colour schemes Blue, Green, Pink and Yellow · English and German
 - **Support package:** one click creates a small ZIP for bug reports, without your login or user name
-- **Update hint** when a new version is available
+- **One-click updates** (from 0.3.2 on): downloaded and checked in the background, installed with one click
+- **"?" info boxes** next to the trickier settings explain them right in the window, also in VR
 
 <table>
 <tr>
@@ -64,8 +66,8 @@ While the VR module is switched on, Windows loads it into **every OpenXR game** 
 ## Requirements
 
 - **Windows only:** Windows 10 or 11 (64-bit), administrator rights for the installation
-- **Quest 3 connected to your PC.** Every way works: **Meta Horizon Link** (cable or Air Link),
-  **SteamVR** and **Virtual Desktop** (tested via SteamVR; Virtual Desktop's own runtime VDXR not tested yet).
+- **Quest 3 connected to your PC:** **Meta Horizon Link** (cable), **SteamVR** and **Virtual Desktop** (via SteamVR)
+  are tested. **Air Link** and Virtual Desktop's own runtime **VDXR** should work too, but haven't been tested yet.
   Other Quest models or PC VR headsets should work too, but are untested.
 - A game that uses **OpenXR**. Games that only use OpenVR won't show the panel.
 - Tested with **Population: One** (Meta Link, SteamVR, SteamVR + Virtual Desktop) and **Beat Saber**
@@ -95,28 +97,36 @@ You can check the download yourself:
 
 ### Updating
 
-When a new version is out, Chitty Chat shows **"Version X.Y.Z available – Download"**. Download the new
-setup and install it over the old version. Your settings are kept. **Restart a running VR game**
-afterwards, because the VR module is loaded when the game starts.
+**From 0.3.2 on:** Chitty Chat downloads a new version in the background and checks it (SHA-256). Then the bar
+at the bottom shows **"Update X.Y.Z ready – Install now / Later"**. Click **Install now**: Windows asks once for
+administrator rights, Chitty Chat installs the update and starts again. Your settings are kept.
+
+**Coming from 0.3.0 or 0.3.1:** you'll see **"Version 0.3.2 available – Download"** one last time. Download the
+setup and install it over the old version.
+
+**Restart a running VR game** after an update, because the VR module is loaded when the game starts.
 
 ## Quick guide
 
 | Setting | What it does |
 |---|---|
 | **Base hand** (left/right) | The hand the chat sits on. The other hand scrolls and grabs. |
-| **Palm / Wristwatch / Both** | Which hand movement shows the chat |
-| **Always visible** | Panel stays on your hand like a watch and is only hidden from behind |
-| **Show delay** | How long you have to look before the chat appears |
-| **Angle tolerance** | Higher = more forgiving |
-| **Max. hand distance** | How close your hand has to be to your head |
-| **Metrics: Hand** (left/right) | Hand for the metrics panel. On your base hand it uses the free spot. |
+| **Activation gesture:** Show palm / Check wrist | The movement that brings up the panel. **Where** the panel sits is set separately with *Adjust in VR*. |
+| **Always visible (no gesture)** | Panel stays on your hand like a watch and is only hidden from behind |
+| **Gesture detection:** Show delay | How long you have to look before the panel appears |
+| **Gesture detection:** Angle tolerance | Higher = more forgiving |
+| **Gesture detection:** Max. hand distance | How close your hand has to be to your head |
+| **Timestamps** | Small time in front of every message (on by default) |
+| **Metrics: Hand** (left/right) | Hand for the metrics panel. On your base hand it automatically uses the gesture the chat doesn't use. |
 | **Framedrops** (metrics) | Frames the game didn't deliver in time |
 | **Headroom** (metrics) | Time left per frame. Small or negative = the game is at its limit. |
 | **Default** (Position) | Puts chat and metrics panel back to their default spot and size (asks first) |
 
-**Adjust in VR:** grab the panel with grip or trigger of your other hand. Stick = width/height.
-While adjusting, **game controls are paused** (your hands still move). Finish with **Done** or the
-green check mark on the panel.
+**Adjust in VR:** grab a panel with the grip button of your other hand and move it; the stick makes it bigger
+or smaller. While adjusting, **game controls are paused** (your hands still move). Finish by touching and
+holding the **green check mark on the chat panel**, or with **Done** in the window.
+The chat and the metrics panel each remember their **own position for each gesture**. Positions are always
+relative to your controller: the panel moves with your hand, even if you place it further away.
 
 **VR menu:** point at the window from a bit of distance (it can't be pulled closer than 50 cm).
 
@@ -207,7 +217,7 @@ Platforms, Inc. Chitty Chat isn't affiliated with Twitch or Meta.
 **Dein Twitch-Chat an der Hand in PC-VR.** Dreh die Hand, und der Chat erscheint. Dreh sie weg, und er
 ist wieder weg. Ein universelles Tool für **Quest 3 PC-VR unter Windows**. Entwickelt wurde es für
 **Meta Horizon Link**, wo es so etwas bisher nicht gab. Es läuft aber egal, wie deine Quest mit dem PC
-verbunden ist: Link-Kabel, Air Link, SteamVR oder Virtual Desktop.
+verbunden ist: Link-Kabel, SteamVR oder Virtual Desktop (Air Link sollte auch gehen, ist aber noch nicht getestet).
 
 > 🧪 **Öffentliche Beta.** Es kann noch etwas haken. Bitte Fehler melden (siehe [Fehler melden](#fehler-melden)).
 
@@ -233,11 +243,12 @@ Solange das VR-Modul eingeschaltet ist, lädt Windows es in **jedes OpenXR-Spiel
 
 ## Was es kann
 
-- **Chat an der Hand:** Handfläche, Armbanduhr, beides oder **dauerhaft sichtbar** wie eine Uhr
+- **Chat an der Hand:** per Geste einblenden (**Handfläche zeigen** oder **auf die Uhr schauen**) oder **dauerhaft sichtbar**
 - **Scrollen** per Wischen mit dem anderen Controller, **Lese-Pause**, solange du hinschaust
 - **In VR einstellen:** Panel greifen, verschieben und per Stick Breite und Höhe ändern
 - **VR-Menü:** Zahnrad am Panel berühren, und das Einstellungsfenster öffnet sich in VR
-- **Emotes** (Twitch, BTTV, 7TV), Live-Status und Zuschauerzahl
+- **Emotes** (Twitch, BTTV, 7TV), **Zeitstempel**, Live-Status und Zuschauerzahl
+- **Hebräisch und Arabisch** werden wie auf Twitch von rechts nach links angezeigt
 - **Alerts:** Follows, Kanalpunkte, Subs, Raids, Bits
 - **Benachrichtigung per Vibration und Ton**, getrennt für Chat und Metrik: Muster (doppelt oder lang),
   Stärke, Klang, Lautstärke und sogar ein **eigener Ton** (WAV)
@@ -247,7 +258,8 @@ Solange das VR-Modul eingeschaltet ist, lädt Windows es in **jedes OpenXR-Spiel
 - Farbschemata Blau, Grün, Pink und Gelb · Deutsch und Englisch
 - **Support-Paket:** Ein Klick erstellt eine kleine ZIP-Datei für Fehlermeldungen, ohne Anmeldung und
   Benutzernamen
-- **Update-Hinweis**, sobald eine neue Version da ist
+- **Updates mit einem Klick** (ab 0.3.2): im Hintergrund geladen und geprüft, mit einem Klick installiert
+- **Infoboxen „?“** neben den kniffligeren Einstellungen erklären sie direkt im Fenster, auch in VR
 
 <table>
 <tr>
@@ -263,8 +275,8 @@ Solange das VR-Modul eingeschaltet ist, lädt Windows es in **jedes OpenXR-Spiel
 ## Voraussetzungen
 
 - **Nur Windows:** Windows 10 oder 11 (64 Bit), Administratorrechte für die Installation
-- **Quest 3 am PC.** Jede Verbindungsart geht: **Meta Horizon Link** (Kabel oder Air Link),
-  **SteamVR** und **Virtual Desktop** (getestet über SteamVR; die eigene Laufzeit VDXR von Virtual Desktop noch nicht).
+- **Quest 3 am PC:** Getestet sind **Meta Horizon Link** (Kabel), **SteamVR** und **Virtual Desktop** (über SteamVR).
+  **Air Link** und die eigene Laufzeit **VDXR** von Virtual Desktop sollten auch gehen, sind aber noch nicht getestet.
   Andere Quest-Modelle oder PC-VR-Brillen sollten auch gehen, sind aber nicht getestet.
 - Ein Spiel mit **OpenXR**. Spiele, die nur OpenVR nutzen, zeigen das Panel nicht.
 - Getestet mit **Population: One** (Meta Link, SteamVR, SteamVR + Virtual Desktop) und **Beat Saber**
@@ -287,28 +299,37 @@ nicht im Hintergrund weiter.
 **Download prüfen:** Die SHA-256-Prüfsumme und ein VirusTotal-Link stehen in den Release-Notizen
 (GitHub zeigt die Prüfsumme auch neben der Datei). In PowerShell: `Get-FileHash .\ChittyChat-Setup.exe`
 
-**Update:** Gibt es eine neue Version, zeigt Chitty Chat **„Version X.Y.Z verfügbar – Herunterladen“**.
-Neues Setup herunterladen und einfach drüber installieren. Die Einstellungen bleiben erhalten.
-**Ein laufendes VR-Spiel danach neu starten**, weil das VR-Modul beim Spielstart geladen wird.
+**Update ab 0.3.2:** Chitty Chat lädt eine neue Version im Hintergrund und prüft sie (SHA-256). Dann steht in der
+Leiste unten **„Update X.Y.Z bereit – Jetzt installieren / Später“**. Auf **Jetzt installieren** klicken: Windows
+fragt einmal nach Administratorrechten, Chitty Chat installiert das Update und startet neu. Die Einstellungen
+bleiben erhalten.
+
+**Von 0.3.0 oder 0.3.1 aus** kommt ein letztes Mal **„Version 0.3.2 verfügbar – Herunterladen“**. Setup
+herunterladen und einfach drüber installieren.
+
+**Ein laufendes VR-Spiel nach einem Update neu starten**, weil das VR-Modul beim Spielstart geladen wird.
 
 ## Kurzanleitung
 
 | Einstellung | Bedeutung |
 |---|---|
 | **Basis-Hand** (links/rechts) | Die Hand mit dem Chat. Die andere Hand scrollt und greift. |
-| **Handfläche / Armbanduhr / Beide** | Mit welcher Bewegung der Chat erscheint |
-| **Dauerhaft sichtbar** | Panel bleibt an der Hand wie eine Uhr, nur von hinten unsichtbar |
-| **Verzögerung** | So lange musst du hinschauen, bis der Chat erscheint |
-| **Winkel-Toleranz** | Höher = großzügiger |
-| **Max. Abstand Hand** | Wie nah die Hand am Kopf sein muss |
-| **Metrik: Hand** (links/rechts) | Hand für das Metrik-Panel. An der Basis-Hand nimmt es die freie Stelle. |
+| **Aktivierungsgeste:** Handfläche zeigen / Auf die Uhr schauen | Die Bewegung, mit der das Panel erscheint. **Wo** es hängt, stellst du getrennt mit *In VR einstellen* ein. |
+| **Dauerhaft sichtbar (ohne Geste)** | Panel bleibt an der Hand wie eine Uhr, nur von hinten unsichtbar |
+| **Gestenerkennung:** Verzögerung | So lange musst du hinschauen, bis das Panel erscheint |
+| **Gestenerkennung:** Winkel-Toleranz | Höher = großzügiger |
+| **Gestenerkennung:** Max. Abstand Hand | Wie nah die Hand am Kopf sein muss |
+| **Zeitstempel** | Kleine Uhrzeit vor jeder Nachricht (Standard: an) |
+| **Metrik: Hand** (links/rechts) | Hand für das Metrik-Panel. An der Basis-Hand nimmt es automatisch die Geste, die der Chat nicht nutzt. |
 | **Framedrops** (Metrik) | Bilder, die das Spiel nicht rechtzeitig geliefert hat |
 | **Puffer** (Metrik) | Zeit, die pro Bild noch übrig ist. Klein oder negativ = das Spiel ist am Limit. |
 | **Standard** (Position) | Setzt Chat- und Metrik-Panel auf Standardlage und -größe zurück (mit Rückfrage) |
 
-**In VR einstellen:** Panel mit Griff oder Trigger der anderen Hand greifen, Stick = Breite/Höhe.
-Solange das läuft, ist die **Spiel-Steuerung pausiert** (die Hände bewegen sich weiter). Beenden mit
-**Fertig** oder dem grünen Haken am Panel.
+**In VR einstellen:** Ein Panel mit der Greiftaste der anderen Hand greifen und verschieben, mit dem Stick
+größer oder kleiner machen. Solange das läuft, ist die **Spiel-Steuerung pausiert** (die Hände bewegen sich
+weiter). Beenden mit dem **grünen Haken am Chat-Panel** (antippen und halten) oder mit **Fertig** im Fenster.
+Chat- und Metrik-Panel merken sich **je Geste eine eigene Lage**. Die Lage gilt immer relativ zum Controller:
+Das Panel bewegt sich mit deiner Hand mit, auch wenn du es weiter weg platzierst.
 
 **VR-Menü:** Aus etwas Abstand auf das Fenster zielen (näher als 50 cm lässt es sich nicht heranziehen).
 
