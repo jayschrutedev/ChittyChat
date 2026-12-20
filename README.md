@@ -1,4 +1,6 @@
-# Chitty Chat
+<p align="center"><img src="bilder/icon.png" width="128" height="128" alt="Chitty Chat icon"></p>
+
+<h1 align="center">Chitty Chat</h1>
 
 **Your Twitch chat in PC VR – on your hand or fixed in the room.** Turn your hand and the chat appears, turn
 it away and it's gone. Or place it next to you like a second monitor.
