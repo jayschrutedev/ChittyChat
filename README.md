@@ -2,18 +2,20 @@
 
 <h1 align="center">Chitty Chat</h1>
 
-**Your Twitch chat in PC VR – on your hand or fixed in the room.** Turn your hand and the chat appears, turn
+**PCVR overlay tool for your Twitch chat – on your hand or fixed in the room.** Turn your hand and the chat appears, turn
 it away and it's gone. Or place it next to you like a second monitor.
-A universal tool for **Quest 3 PC VR on Windows**. It was made for **Meta Horizon Link**, where nothing
-like this existed so far, but it works no matter how your Quest is connected to the PC: Link cable,
-SteamVR or Virtual Desktop (Air Link should work too, but hasn't been tested yet).
+
+Built for **Quest and Meta Link PCVR on Windows**, where nothing like this existed so far.
+It also works with **SteamVR** and **Virtual Desktop** (VDXR or SteamVR).
+
+Tested with Quest 3. It should work with any other headset
+on Windows PCVR in OpenXR games. **Testers wanted!**
 
 > 🧪 **Public beta.** Things may still break. Please report bugs (see [Reporting bugs](#reporting-bugs)).
 
 **⬇️ [Download the latest version](https://github.com/jayschrutedev/ChittyChat/releases/latest)** (the green
 "Code" button only contains this page, not the program).
 
-🇩🇪 [Deutsche Anleitung weiter unten](#deutsch)
 
 **Chat, metrics and settings – all inside VR**
 
@@ -74,13 +76,12 @@ While the VR module is switched on, Windows loads it into **every OpenXR game** 
 ## Requirements
 
 - **Windows only:** Windows 10 or 11 (64-bit), administrator rights for the installation
-- **Tested with Quest 3:** **Meta Horizon Link** (cable), **SteamVR** and **Virtual Desktop** (via SteamVR).
-  **Air Link** and Virtual Desktop's own runtime **VDXR** should work too, but haven't been tested yet.
+- **Tested with Quest 3:** **Meta Horizon Link** (cable and Air Link), **SteamVR** and **Virtual Desktop** (via SteamVR and VDXR).
 - **Other headsets:** Quest 2, 3S and Pro should work the same way. Via SteamVR, **Index / Bigscreen Beyond,
-  Steam Frame (streaming from the PC), Pico, PSVR2 and Vive** should work too – **testers wanted!**
+  Steam Frame (PCVR), Pico, PSVR2 and Vive** should work too – **testers wanted!**
   With controllers other than Quest's, the panels may sit a bit crooked at first: fix it with *Adjust in VR*.
 - A game that uses **OpenXR**. Games that only use OpenVR won't show the panels.
-- Tested with **Population: One** (Meta Link, SteamVR + Virtual Desktop) and **Beat Saber**
+- Successfully tested with **Population: One** and **Beat Saber**.
 
 ## Installation
 
@@ -302,297 +303,4 @@ Their licence texts are in **`THIRD_PARTY_LICENSES.txt`** in the program folder.
 Twitch is a trademark of Twitch Interactive, Inc. Meta, Quest and Horizon are trademarks of Meta
 Platforms, Inc. Chitty Chat isn't affiliated with Twitch or Meta.
 
----
 
-<a id="deutsch"></a>
-# 🇩🇪 Deutsch
-
-**Dein Twitch-Chat in PC-VR – an der Hand oder fest im Raum.** Dreh die Hand, und der Chat erscheint. Dreh sie
-weg, und er ist wieder weg. Oder stell ihn wie einen zweiten Monitor neben dich.
-Ein universelles Tool für **Quest 3 PC-VR unter Windows**. Entwickelt wurde es für **Meta Horizon Link**, wo es
-so etwas bisher nicht gab. Es läuft aber egal, wie deine Quest mit dem PC verbunden ist: Link-Kabel, SteamVR oder
-Virtual Desktop (Air Link sollte auch gehen, ist aber noch nicht getestet).
-
-> 🧪 **Öffentliche Beta.** Es kann noch etwas haken. Bitte Fehler melden (siehe [Fehler melden](#fehler-melden)).
-
-**⬇️ [Neueste Version herunterladen](https://github.com/jayschrutedev/ChittyChat/releases/latest)** (der grüne
-Knopf „Code“ enthält nur diese Seite, nicht das Programm).
-
-**Chat, Metrik und Einstellungen – alles direkt in VR**
-
-<img src="bilder/uebersicht.jpg" width="640" alt="Chat an der linken Hand, VR-Menü in der Mitte, Metrik-Panel an der rechten Hand in Population: One">
-
-## ⚠️ Bitte zuerst lesen: Anti-Cheat und keine Garantie
-
-Chitty Chat blendet den Chat über eine kleine **OpenXR-Erweiterung** (das „VR-Modul“) im Spiel ein.
-Solange das VR-Modul eingeschaltet ist, lädt Windows es in **jedes OpenXR-Spiel**.
-
-- **Anti-Cheat-Software kann darauf anspringen.** Manche Spiele reagieren auf alles, was ins Spiel
-  geladen wird. Im schlimmsten Fall droht ein **Kick oder Bann**.
-- Manche Anti-Cheat-Systeme blockieren das VR-Modul einfach. Beispiel: In **Forefront** (Easy Anti-Cheat) läuft
-  das Spiel ganz normal, es erscheinen aber keine Panels.
-- Ich kann nicht jedes Spiel testen und **keine Garantie** geben, dass ein Spiel Chitty Chat akzeptiert.
-- **Bei Spielen mit Anti-Cheat das VR-Modul vorher ausschalten:** Chitty Chat → Reiter **System** →
-  **VR-Modul: AUS**. Danach das Spiel neu starten.
-- Chitty Chat wird **ohne Gewähr** bereitgestellt. **Die Nutzung erfolgt auf eigene Gefahr.**
-  Für Banns, verlorenen Spielfortschritt, Abstürze oder sonstige Schäden übernehme ich keine Haftung.
-
-## Was es kann
-
-- **Chat an der Hand:** per Geste einblenden (**Handfläche zeigen** oder **auf die Uhr schauen**) oder **immer sichtbar**
-- **Fest im Raum:** ein Panel von der Hand wegziehen und frei im Raum stehen lassen, wie einen zweiten Monitor
-- **Knöpfe am Panel**, bedient mit einem Zeigestrahl der anderen Hand: VR-Menü, Position einstellen, Clip
-- **Twitch-Clips aus VR:** ein Knopf erstellt einen Clip deines Streams (optional)
-- **Scrollen** per Wischen mit dem anderen Controller, **Lese-Pause**, solange du hinschaust
-- **In VR einstellen:** Panel greifen und an Handfläche, Handgelenk, die andere Hand oder in den Raum setzen
-- **VR-Menü:** das ganze Einstellungsfenster direkt in VR
-- **Emotes** (Twitch, BTTV, 7TV), **Zeitstempel**, Live-Status und Zuschauerzahl
-- **Hebräisch und Arabisch** werden wie auf Twitch von rechts nach links angezeigt
-- **Alerts:** Follows, Kanalpunkte, Subs, Raids, Bits
-- **Benachrichtigung per Vibration und Ton**, getrennt für Chat und Metrik: Muster (doppelt oder lang),
-  Stärke, Klang, Lautstärke und sogar ein **eigener Ton** (WAV)
-- **Metrik-Panel** (optional): FPS mit Ampel (stabil / knapp / halbe Rate – wohl ASW), 1 % Low, Framedrops,
-  Puffer, Renderzeit CPU und GPU, Bildzeit-Diagramm, CPU/Kern max/GPU/VRAM/RAM/Upload und welcher Teil
-  **bremst**. An der Hand, fest im Raum oder **am Chat angedockt**.
-- Beide Panels lassen sich einzeln abschalten (z. B. nur Benachrichtigungen)
-- Farbschemata Blau, Grün, Pink und Gelb · Deutsch und Englisch
-- **Support-Paket:** Ein Klick erstellt eine kleine ZIP-Datei für Fehlermeldungen, ohne Anmeldung und
-  Benutzernamen
-- **Updates mit einem Klick:** im Hintergrund geladen und geprüft, mit einem Klick installiert
-
-<table>
-<tr>
-<td width="50%" align="center"><b>Hand wegdrehen – freie Sicht beim Zielen</b></td>
-<td width="50%" align="center"><b>Greifen, verschieben, Größe ändern – direkt in VR</b></td>
-</tr>
-<tr>
-<td><img src="bilder/zielen.jpg" alt="Zielen in Population: One ohne Chatfenster im Weg"></td>
-<td><img src="bilder/einstellen.jpg" alt="Chat-Panel an der Handfläche im Einstell-Modus"></td>
-</tr>
-</table>
-
-## Voraussetzungen
-
-- **Nur Windows:** Windows 10 oder 11 (64 Bit), Administratorrechte für die Installation
-- **Getestet mit Quest 3:** **Meta Horizon Link** (Kabel), **SteamVR** und **Virtual Desktop** (über SteamVR).
-  **Air Link** und die eigene Laufzeit **VDXR** von Virtual Desktop sollten auch gehen, sind aber noch nicht getestet.
-- **Andere Brillen:** Quest 2, 3S und Pro sollten genauso laufen. Über SteamVR sollten auch **Index / Bigscreen Beyond,
-  Steam Frame (Streaming vom PC), Pico, PSVR2 und Vive** funktionieren – **Tester gesucht!** Mit anderen Controllern
-  als denen der Quest sitzen die Panels anfangs eventuell etwas schief: mit *In VR einstellen* korrigieren.
-- Ein Spiel mit **OpenXR**. Spiele, die nur OpenVR nutzen, zeigen die Panels nicht.
-- Getestet mit **Population: One** (Meta Link, SteamVR + Virtual Desktop) und **Beat Saber**
-
-## Installation
-
-1. **`ChittyChat-Setup.exe`** vom [neuesten Release](https://github.com/jayschrutedev/ChittyChat/releases/latest) herunterladen.
-2. Ausführen. Windows zeigt eventuell ein blaues Fenster **„Der Computer wurde durch Windows geschützt“**.
-   Dann auf **Weitere Informationen** → **Trotzdem ausführen** klicken. Chitty Chat hat kein
-   kostenpflichtiges Zertifikat, deshalb kennt Windows es noch nicht.
-3. Chitty Chat starten und **mit Twitch anmelden** (Kachel oben rechts): den angezeigten Code im Browser
-   eingeben und bestätigen. **Die Anmeldung ist Pflicht.** Chitty Chat zeigt immer den Chat deines
-   **eigenen Kanals**. Fremde Chats lassen sich damit nicht mitlesen.
-4. Chitty Chat verbindet sich danach von selbst. Abmelden geht jederzeit über die Twitch-Kachel.
-5. VR-Spiel starten, Hand drehen, und da ist dein Chat.
-
-**Chitty Chat muss laufen**, während du spielst. Schließt du es, verschwindet der Chat in VR. Es läuft
-nicht im Hintergrund weiter. **Die Panels erscheinen nur, solange ein VR-Spiel läuft** – nicht im Link-Menü oder
-in der Link-Startumgebung.
-
-**Download prüfen:** Die SHA-256-Prüfsumme und ein VirusTotal-Link stehen in den Release-Notizen
-(GitHub zeigt die Prüfsumme auch neben der Datei). In PowerShell: `Get-FileHash .\ChittyChat-Setup.exe`
-
-**Update:** Chitty Chat lädt eine neue Version im Hintergrund und prüft sie (SHA-256). Dann steht in der Leiste
-unten **„Update X.Y.Z bereit – Jetzt installieren / Später“**. Auf **Jetzt installieren** klicken: Windows fragt
-einmal nach Administratorrechten, Chitty Chat installiert das Update und startet neu. Die Einstellungen bleiben
-erhalten. **Von 0.3.0 oder 0.3.1 aus** kommt stattdessen **„Version X.Y.Z verfügbar – Herunterladen“**: Setup
-herunterladen und einfach drüber installieren. **Ein laufendes VR-Spiel nach einem Update neu starten**, weil das
-VR-Modul beim Spielstart geladen wird.
-
-## So funktioniert's
-
-Das Einstellungsfenster hat die Reiter **VR Panel · Chat & Clips · Benachrichtigungen · System · Hilfe**.
-Alles darin gibt es in VR auch über das VR-Menü.
-
-### Wo ein Panel hängt: „Befestigung“
-
-Jedes Panel (Chat und Metrik) hat eine eigene Einstellung:
-
-| Befestigung | Bedeutung |
-|---|---|
-| **An der Hand** | Das Panel hängt an deiner Hand (der Chat immer an der **Basis-Hand**). |
-| **Fest im Raum** | Das Panel steht an einer Stelle in deinem echten Zimmer, wie ein zweiter Monitor. Es ist immer sichtbar. |
-| **Am Chat** | Nur Metrik: Das Metrik-Panel hängt direkt an einer Kante des Chats und erscheint mit ihm. |
-
-### Wann es erscheint: „Einblenden“ und „Lage“
-
-Für Panels an der Hand:
-
-- **Handfläche zeigen** – Handfläche zum Gesicht drehen.
-- **Auf die Uhr schauen** – aufs Handgelenk schauen wie auf eine Uhr.
-- **Immer sichtbar** – das Panel bleibt die ganze Zeit sichtbar. Dann wählt **Lage**, ob es **an der Handfläche**
-  oder **am Handgelenk** sitzt.
-
-Jede Geste hat ihre **eigene Lage**, die du mit *In VR einstellen* frei festlegst. Die Geste ist nur die Bewegung,
-mit der das Panel erscheint. Hängt die Metrik neben dem Chat an der Basis-Hand, nimmt sie automatisch die Geste
-(bzw. Lage), die der Chat nicht nutzt.
-
-### Knöpfe am Panel
-
-Mit dem **Strahl der anderen Hand** zielen und **den Abzug halten, bis der Ring voll ist** (kurzes Antippen löst
-nichts aus, damit du beim Schießen nicht aus Versehen etwas drückst):
-
-- **Zahnrad** – öffnet das VR-Menü
-- **Vier Pfeile** – *In VR einstellen* (währenddessen wird derselbe Knopf zum **Haken** zum Beenden)
-- **Re-Pose** (Kreis-Pfeil) – holt Panels, die fest im Raum stehen, wieder vor dich
-- **Kamera** – erstellt einen Twitch-Clip (nur wenn der Clip-Knopf eingeschaltet ist)
-
-Die Knöpfe sitzen in einer Linie am Chat-Panel. Ist der Chat aus, wandern sie zum Metrik-Panel. Sobald ein Panel
-**fest im Raum** steht, erscheinen die Knöpfe (Zahnrad, Re-Pose, Clip) zusätzlich in der **Handfläche einer freien Hand**.
-
-### In VR einstellen
-
-Starten mit dem Vier-Pfeile-Knopf oder *In VR einstellen* im Fenster. Solange das läuft, ist die
-**Spiel-Steuerung pausiert** (die Hände bewegen sich weiter).
-
-- Ein Panel mit Griff oder Trigger der anderen Hand **greifen** und verschieben.
-- **Größe:** beim Halten oder auch **nur beim Draufzeigen** ändert der Stick Breite und Höhe.
-- Ein **Schild** über dem Panel zeigt, wohin es beim Loslassen kommt, dazu ein kurzes Ticken im Controller:
-  **→ Handfläche**, **→ Handgelenk**, **→ Andere Hand**, **→ Fest im Raum**, **→ Am Chat**.
-  - Nah an der Hand, an der es hängt: Die Seite der Hand wird erkannt (Handfläche oder Handgelenk).
-  - Etwas weiter weggezogen: Es wechselt an die **andere Hand**.
-  - Weit weggezogen: Es steht **fest im Raum** und hängt am Strahl deiner Hand. Stick vor/zurück schiebt es weiter
-    weg oder holt es näher.
-  - Ein Raum-Panel nah an eine Hand holen: Es rastet wieder an der Hand ein.
-  - Metrik-Panel nah an eine Kante des Chats: Es dockt dort an.
-- Beenden mit den Knöpfen unter der **Erklärtafel** („Lage übernehmen – zurück zu den Einstellungen“ / „… zurück
-  zum Spiel“), dem **Haken** am Panel oder **Fertig** im Fenster.
-
-Lagen an der Hand gelten immer relativ zum Controller: Das Panel bewegt sich mit deiner Hand mit, auch wenn du es
-weiter weg platzierst. **Standard** (neben *In VR einstellen*) setzt beide Panels auf Standardlage und -größe zurück
-(mit Rückfrage).
-
-### Panels abschalten
-
-Im Reiter **VR Panel** lassen sich Chat-Panel und Metrik-Panel einzeln abschalten. Ist das Chat-Panel aus, gehen
-auch seine Töne und Vibrationen aus – der Reiter **Benachrichtigungen** bietet dann an, sie ohne Panel einzuschalten
-(nur Benachrichtigungen). Sind beide Panels aus, wird in VR nichts angezeigt, Einstellungen gehen dann nur am PC.
-
-## Clips
-
-Einen Twitch-Clip deines Streams erstellen, ohne VR zu verlassen.
-
-1. Reiter **Chat & Clips** → **Clip-Knopf am Panel** einschalten und die **Länge** wählen (15, 30 oder 60 Sekunden).
-2. Beim ersten Mal bittet Chitty Chat dich, dich **einmal neu bei Twitch anzumelden** (gleicher Code wie bei der
-   ersten Anmeldung), damit es Clips erstellen darf. In Twitch selbst musst du nichts einstellen.
-3. In VR auf den **Kamera-Knopf** zielen und den Abzug halten. Das Panel zeigt an, wenn der Clip fertig ist.
-
-- Clips gehen nur, **während du live bist**. Offline zeigt das Panel **„Du bist offline“**.
-- Der Clip landet in deinem Twitch-Konto unter **Clips**. Als Titel bekommt er das **Streamdatum und eine Nummer**,
-  z. B. `07.12.2026 #1` (auf Englisch `2026-12-07 #1`).
-- **Letzter Clip** im Reiter *Chat & Clips* zeigt die Uhrzeit deines letzten Clips mit einem Link zum Öffnen.
-
-## Benachrichtigungen
-
-Reiter **Benachrichtigungen**. Oben wählst du die **Ausgabe** (Tongerät) für alle Töne.
-**Chat** und **Metrik** haben jeweils eigene Einstellungen:
-
-- **Vibration** an/aus · **Doppelt** oder **Lang** · **Stärke** 10–100 % · Test
-- **Ton** an/aus · Klang (Pop, Marimba, Bubbles, Kristall oder **Eigener Ton …**) · **Lautstärke** · Test
-
-**Eigener Ton:** eine unkomprimierte **WAV-Datei** wählen. Chitty Chat kopiert sie (sie funktioniert also
-weiter, wenn du das Original löschst) und kürzt sie auf etwa 3 Sekunden. Auswählen geht nur am PC, in VR
-kannst du den Ton danach wie die anderen auswählen und testen.
-
-Beim Chat legst du außerdem fest, **wobei** benachrichtigt wird (alle Nachrichten oder nur Erwähnungen,
-Follows, Subs …), und kannst eine **Ruhezeit** und **keine Meldung, während du aufs Panel schaust** einstellen.
-Die Metrik-Warnung ist **standardmäßig aus**. Eingeschaltet kommt sie, wenn die FPS 5 Sekunden lang deutlich
-unter der Bildrate der Brille liegen (höchstens alle 30 s).
-
-**Tipp:** In schnellen Spielen vibriert die Waffenhand ständig, da spürst du eine Vibration oft nicht.
-Für die Metrik-Warnung lieber den Ton nutzen oder das Metrik-Panel an die Basis-Hand hängen.
-
-**Ton und Stream:** Als Ausgabe die Brille wählen. Dann landen die Töne normalerweise nicht im Stream.
-
-## Kurzanleitung
-
-| Einstellung | Bedeutung |
-|---|---|
-| **Basis-Hand** (links/rechts) | Die Hand mit dem Chat. Die andere Hand zielt, scrollt und greift. |
-| **Befestigung** | An der Hand · Fest im Raum · Am Chat (nur Metrik) |
-| **Einblenden** | Handfläche zeigen · Auf die Uhr schauen · Immer sichtbar |
-| **Lage** | an der Handfläche / am Handgelenk – nur bei *Immer sichtbar* |
-| **Verzögerung** | So lange musst du hinschauen, bis das Panel erscheint |
-| **Winkel-Toleranz** | Höher = großzügiger |
-| **Max. Abstand Hand** | Wie nah die Hand am Kopf sein muss |
-| **Zeitstempel** | Kleine Uhrzeit vor jeder Nachricht (Standard: an) |
-| **Metrik: Hand** (links/rechts) | Hand für das Metrik-Panel, wenn es an einer Hand hängt |
-| **Framedrops** (Metrik) | Bilder, die das Spiel nicht rechtzeitig geliefert hat |
-| **Puffer** (Metrik) | Zeit, die pro Bild noch übrig ist. Klein oder negativ = das Spiel ist am Limit. |
-| **Standard** (Position) | Setzt Chat- und Metrik-Panel auf Standardlage und -größe zurück (mit Rückfrage) |
-
-## Problemlösung
-
-| Problem | Lösung |
-|---|---|
-| **In VR erscheinen keine Panels** | Die Panels erscheinen nur, **solange ein VR-Spiel läuft**, nicht im Link-Menü oder in der Link-Startumgebung. Nur OpenXR-Spiele werden unterstützt. Ist das VR-Modul AN (Reiter System)? Sind die Panels eingeschaltet (Reiter VR Panel)? |
-| **In einem bestimmten Spiel keine Panels** | Das Spiel nutzt eventuell nur OpenVR, oder sein Anti-Cheat blockiert das VR-Modul (z. B. Forefront mit Easy Anti-Cheat). |
-| **Der Chat ist in VR verschwunden** | Chitty Chat muss laufen. Schließen beendet den Chat in VR. |
-| **Neue Version installiert, im Spiel ändert sich nichts** | Spiel neu starten. Das VR-Modul wird beim Spielstart geladen. |
-| **Ein Knopf am Panel reagiert nicht** | Mit dem Strahl der **anderen** Hand zielen und den Abzug **halten**, bis der Ring voll ist. |
-| **Ein Panel fest im Raum ist außer Sicht** | **Re-Pose** in der Handfläche der freien Hand drücken – holt das Panel wieder vor dich. Oder *Standard*. |
-| **Panels sitzen schief (andere Controller als Quest)** | Mit *In VR einstellen* dorthin setzen, wo du sie haben willst. |
-| **Clip-Knopf: „Du bist offline“** | Clips gehen nur, während du auf Twitch live bist. |
-| **Clip-Knopf fehlt / fragt nach Anmeldung** | Im Reiter *Chat & Clips* einschalten und dich auf Nachfrage einmal neu bei Twitch anmelden. |
-| **Der Punkt im VR-Menü flackert oder verschwindet** | Fenster nicht zu dicht heranziehen, aus etwas Abstand zielen. Über Leiste und Ecke wird der Punkt bewusst ausgeblendet. |
-| **Die Hand wirkt wie hinter dem VR-Menü** | Normal: Das Fenster liegt immer über dem Spielbild. |
-| **Die Test-Vibration kommt nicht** | Das Link-Menü ist offen (Meta-Taste). Die Vibration wartet, bis es zu ist. Vibration geht nur, solange ein Spiel mit Chitty Chat läuft. |
-| **Vibration zu schwach** | **Stärke** prüfen (100 % ist das Maximum) oder **Lang** wählen. Vibriert das Spiel an derselben Hand, kann es unsere Vibration überdecken. |
-| **Ich merke die Metrik-Warnung nicht** | Sie ist standardmäßig aus: im Reiter Benachrichtigungen einschalten. Den Ton nutzen oder das Metrik-Panel an die Basis-Hand hängen. |
-| **SteamVR mit eigener Controller-Belegung: Panel lässt sich nicht greifen/zeigen** | Die Aktionen von Chitty Chat (Griff, Stick, Trigger, Vibration) in deine Belegung eintragen. Mit der Standard-Belegung „Oculus Touch“ geht alles ohne Zutun. |
-| **Link-Menü offen, Controller reagieren nicht** | Erst mit der Meta-Taste schließen. Solange es offen ist, kommen Spiel und Chitty Chat nicht an die Controller. |
-| **Windows warnt beim Installieren** | Siehe Installation, Schritt 2. |
-
-Hat nicht geholfen? → [Fehler melden](#fehler-melden).
-
-## Fehler melden
-
-1. Chitty Chat → Reiter **System** → **Support-Paket erstellen**. Auf dem Desktop erscheint eine ZIP-Datei.
-2. Ein [Issue](https://github.com/jayschrutedev/ChittyChat/issues) eröffnen oder eine Mail an
-   **jayschrutedev@gmail.com** schicken. Die ZIP anhängen und beschreiben, was in welchem Spiel und
-   ungefähr wann passiert ist.
-
-**Was im Support-Paket steckt:** die Diagnose (Windows, PC, Brille, Controller, Einstellungen), die letzten
-Logdateien und die Panel-Positionen. **Nicht** drin: deine Twitch-Anmeldung, die Client-ID und eigene Tondateien.
-Dein Windows-Benutzername wird ersetzt. Im Dateinamen stehen deine **Kennung** (z. B. `CC-7F3K`, zu sehen im
-Reiter System) und dein Twitch-Login-Name, damit ich mehrere Meldungen zuordnen kann. Das Paket bleibt auf
-deinem PC, bis du es selbst verschickst.
-
-Die Logdateien liegen in `%APPDATA%\ChittyChat\Logs\`.
-
-## Datenschutz
-
-Chitty Chat verbindet sich nur mit:
-- **Twitch** für Anmeldung, Chat, Alerts, Live-Status, Emote-Bilder und – nur wenn du den Clip-Knopf einschaltest –
-  das Erstellen von Clips (Berechtigung `clips:edit`)
-- **BTTV** (betterttv.net) und **7TV** (7tv.io / 7tv.app), um die zusätzlichen Emotes des Kanals zu laden
-- **GitHub** für die Update-Prüfung und das Herunterladen von Updates
-
-Kein Tracking, keine Statistiken, es wird nichts automatisch an mich geschickt. Deine Twitch-Anmeldung wird
-**verschlüsselt** nur auf deinem PC gespeichert. „Abmelden“ löscht sie. Die Kennung (`CC-…`) ist ein
-zufälliger Code und verrät nichts über dich.
-
-## Deinstallieren
-
-Windows-Einstellungen → Apps → **Chitty Chat** → Deinstallieren. Das VR-Modul wird dabei mit entfernt.
-Die Einstellungen bleiben in `%APPDATA%\ChittyChat\` und können von Hand gelöscht werden.
-
-## Lizenzen von Drittanbietern
-
-Chitty Chat nutzt Open-Source-Bestandteile (Python, Pillow, websocket-client, PyInstaller, OpenXR).
-Deren Lizenztexte stehen in **`THIRD_PARTY_LICENSES.txt`** im Programmordner.
-
----
-
-© 2026 Jay Schrute. Alle Rechte vorbehalten. Während der Beta kostenlos nutzbar. Weitergabe nicht
-gestattet. Twitch ist eine Marke von Twitch Interactive, Inc. Meta, Quest und Horizon sind Marken von
-Meta Platforms, Inc. Chitty Chat steht in keiner Verbindung zu Twitch oder Meta.
