@@ -23,42 +23,24 @@ on Windows PCVR in OpenXR games. **Testers wanted!**
 
 ---
 
-## ⚠️ Read this first: anti-cheat and no warranty
-
-Chitty Chat shows the chat inside your game with a small **OpenXR layer** (the "VR module").
-While the VR module is switched on, Windows loads it into **every OpenXR game** you start.
-
-- **Anti-cheat software may flag this.** Some games use anti-cheat systems that react to anything
-  loaded into the game. This could, in the worst case, lead to a **kick or a ban**.
-- Some anti-cheat systems simply block the VR module. Example: in **Forefront** (Easy Anti-Cheat) the game runs
-  normally, but no panels appear.
-- I can't test every game and **can't guarantee** that any game will accept Chitty Chat.
-- **For games with anti-cheat, switch the VR module off** before you start them:
-  Chitty Chat → tab **System** → **VR module: OFF**. The game must be restarted after switching.
-- Chitty Chat is provided **as is, without any warranty**. **You use it at your own risk.**
-  I'm not liable for bans, lost progress, crashes or other damage.
-
----
-
 ## Features
 
 - **Chat on your hand:** show it with a gesture (**show palm** or **check wrist**) or keep it **always visible**
-- **Fixed in the room:** pull a panel off your hand and leave it floating where you want it, like a second monitor
-- **Buttons on the panel**, used with a pointer ray from your other hand: VR menu, adjust position, clip
+- **Fixed in the room:** pull a panel off your hand and leave it where you want it, while buttons stay on your palm
+- **Buttons on the panel**: aim with a pointer ray from your other hand and click: VR menu, adjust position, clip
 - **Twitch clips from VR:** one button creates a clip of your stream (optional)
 - **Scroll** by swiping with your other controller, plus a **reading pause** while you look at it
 - **Adjust in VR:** grab a panel, move it to your palm, your wrist, your other hand or into the room
 - **VR menu:** the whole settings window right in VR
-- **Emotes** (Twitch, BTTV, 7TV), **timestamps**, live status and viewer count
-- **Hebrew and Arabic** messages are shown right-to-left, like on Twitch
-- **Alerts:** follows, channel points, subs, raids, bits
+- **Lurk mode:** read any Twitch channel's chat, e.g. a streamer buddy's – even without logging in
+- **Emotes** (Twitch, BTTV, 7TV), **Alerts**, **clock and timestamps** (12 h or 24 h), live status and viewer count
 - **Notifications by vibration and sound**, separately for chat and metrics: pattern (double or long),
   strength, sound, volume, and even **your own sound** (WAV)
 - **Metrics panel** (optional): FPS with a traffic light (stable / tight / half rate – likely ASW), 1% low,
   framedrops, headroom, CPU and GPU render time, frame-time graph, CPU/max core/GPU/VRAM/RAM/upload and
   which part is the **bottleneck**. On your hand, fixed in the room or **docked to the chat**.
 - Both panels can be switched off separately (e.g. notifications only)
-- Colour schemes Blue, Green, Pink and Yellow · English and German
+- Colour schemes Blue, Green, Pink and Yellow · English and German available
 - **Support package:** one click creates a small ZIP for bug reports, without your login or user name
 - **One-click updates:** downloaded and checked in the background, installed with one click
 
@@ -83,13 +65,30 @@ While the VR module is switched on, Windows loads it into **every OpenXR game** 
 - A game that uses **OpenXR**. Games that only use OpenVR won't show the panels.
 - Successfully tested with **Population: One** and **Beat Saber**.
 
+## ⚠️ Be aware
+
+Chitty Chat shows the chat inside your game with a small **OpenXR layer** (the "VR module").
+While the VR module is switched on, Windows loads it into **every OpenXR game** you start.
+
+- **Anti-cheat software may flag this.** Some games use anti-cheat systems that react to anything
+  loaded into the game. This could, in the worst case, lead to a **kick or a ban**.
+- Some anti-cheat systems simply block the VR module. Example: in **Forefront** (Easy Anti-Cheat) the game runs
+  normally, but no panels appear.
+- I can't test every game and **can't guarantee** that any game will accept Chitty Chat.
+- **For games with anti-cheat, switch the VR module off** before you start them:
+  Chitty Chat → tab **System** → **VR module: OFF**. The game must be restarted after switching.
+- Chitty Chat is provided **as is, without any warranty**. **You use it at your own risk.**
+  I'm not liable for bans, lost progress, crashes or other damage.
+
+
 ## Installation
 
 1. Download **`ChittyChat-Setup.exe`** from the [latest release](https://github.com/jayschrutedev/ChittyChat/releases/latest).
 2. Run it. Windows may show a blue **"Windows protected your PC"** window (see below).
 3. Start Chitty Chat and **log in with Twitch** (tile at the top right): enter the code shown in your
-   browser and confirm. **The login is required.** Chitty Chat always shows the chat of **your own
-   channel**, so it can't be used to read other people's chats.
+   browser and confirm. Then Chitty Chat shows the chat of **your own channel**, with alerts, live status and clips.
+   **No Twitch account?** Use **Lurk mode** instead (see [Lurk mode](#lurk-mode)): it shows the chat of any
+   channel, but only the chat.
 4. Chitty Chat connects on its own. You can log out at any time in the Twitch tile.
 5. Start your VR game, turn your hand, and there's your chat.
 
@@ -118,38 +117,46 @@ install it over the old version.
 
 **Restart a running VR game** after an update, because the VR module is loaded when the game starts.
 
-## How it works
 
-The settings window has the tabs **VR Panel · Chat & Clips · Notifications · System · Help**.
+_ _ _ _ _
+
+## User's guide
+
+The settings window has the tabs **VR Panels · Chat & Clips · Notifications · System · Help**.
 Everything in it is also available in VR through the VR menu.
 
-### Where a panel sits: "Attach to"
+### Where a panel sits: "Hand" and "Position"
 
-Each panel (chat and metrics) has its own setting:
+Each panel (chat and metrics) has its own settings in the **VR Panels** tab:
 
-| Attach to | What it means |
+- **Hand:** left or right.
+- **Position:**
+
+| Position | What it means |
 |---|---|
-| **Hand** | The panel sits on your hand (the chat always on your **base hand**). |
+| **Palm** | The panel sits on the palm side of your hand. |
+| **Wrist** | The panel sits on your wrist, like a watch. |
 | **Fixed in room** | The panel stays at one spot in your real room, like a second monitor. It's always visible. |
 | **Docked to chat** | Metrics only: the metrics panel sits right at an edge of the chat and appears together with it. |
 
-### When it appears: "Show panel" and "Position"
+The exact spot is up to you: set it with *Adjust in VR*. If the metrics panel is on the same hand as the chat, it
+automatically takes the position the chat doesn't use.
+
+### When it appears: "Show panel"
 
 For panels on your hand:
 
-- **Show palm** – turn your palm towards your face.
-- **Check wrist** – look at your wrist like at a watch.
-- **Always** – the panel stays visible all the time. Then **Position** chooses whether it sits on the **palm side** or
-  the **wrist side**.
+- **Gesture** – the panel appears when you need it. With *Palm*: turn your palm towards your face. With *Wrist*: look
+  at your wrist like at a watch.
+- **Always** – the panel stays visible all the time.
 
-Each gesture has its **own position**, which you set freely with *Adjust in VR*. The gesture is just the movement that
-brings up the panel. With the metrics panel on your base hand next to the chat, it automatically uses the gesture
-(or position) the chat doesn't use.
+Panels fixed in the room are always visible.
 
 ### Buttons on the panel
 
-Aim with the **ray of your other hand** and **hold the trigger until the ring is full** (a short tap does nothing, so
-you don't press anything by accident while shooting):
+Aim with the **ray of your other hand**, **look at the button** and **pull the trigger**. A button only reacts while
+you're looking at it, so you don't press anything by accident while shooting. When you click a button, the trigger
+doesn't go to the game.
 
 - **Gear** – opens the VR menu
 - **Four arrows** – *Adjust in VR* (while adjusting, the same button becomes a **check mark** to finish)
@@ -157,7 +164,8 @@ you don't press anything by accident while shooting):
 - **Camera** – creates a Twitch clip (only if the clip button is switched on)
 
 The buttons sit in one line at the chat panel. If the chat is switched off, they move to the metrics panel. As soon as
-a panel is **fixed in the room**, the buttons (gear, Re-pose, clip) also appear in the **palm of a free hand**.
+a panel is **fixed in the room**, the buttons (gear, Re-pose, clip) also appear in the **palm of the chat panel's hand**
+(or on a panel that sits on that palm).
 
 ### Adjust in VR
 
@@ -178,13 +186,15 @@ Start with the four-arrow button or *Adjust in VR* in the window. **Game control
   game"), the **check mark** on the panel or **Done** in the window.
 
 Positions on the hand are always relative to your controller: the panel moves with your hand, even if you place it
-further away. **Default** (next to *Adjust in VR*) puts both panels back to their default spot and size (asks first).
+further away. **Default** (under *Quick positioning*, next to *Adjust in VR*) puts both panels back to their default spot
+and size (asks first).
 
 ### Panels off
 
 In the **VR Panel** tab you can switch the chat panel and the metrics panel off separately. If the chat panel is off,
 its sound and vibration go off too – the **Notifications** tab then offers to turn them on without a panel
-(notifications only). If both panels are off, nothing is shown in VR and settings are only possible on the PC.
+(notifications only). If both panels are off, only the gear is left in VR: show the palm of the chat panel's hand and
+it appears, so you can still open the VR menu.
 
 ## Clips
 
@@ -193,12 +203,29 @@ Create a Twitch clip of your stream without leaving VR.
 1. Tab **Chat & Clips** → switch on **Clip button on panel** and choose the **length** (15, 30 or 60 seconds).
 2. The first time, Chitty Chat asks you to **sign in to Twitch once more** (same code as the first login), so it's
    allowed to create clips. Nothing needs to be set up on Twitch itself.
-3. In VR, aim at the **camera button** and hold the trigger. The panel shows when the clip is done.
+3. In VR, aim at the **camera button** and pull the trigger. The panel shows when the clip is done.
 
 - Clips only work **while you're live**. Offline, the panel shows **"You're offline"**.
 - The clip is saved in your Twitch account under **Clips**. Its title is the **stream date and a number**,
   e.g. `2026-12-07 #1` (German: `07.12.2026 #1`).
+- After each try, the clip button waits about **10 seconds** ("Clip already in progress"), so you can't create two clips
+  by accident.
 - **Last clip** in the *Chat & Clips* tab shows the time of your latest clip with a link to open it.
+- No clip button in Lurk mode: clips only work in your own channel.
+
+## Lurk mode
+
+Read the chat of **any Twitch channel** in VR, e.g. while you play with a streamer buddy. Works **without a Twitch
+account**, too.
+
+1. Click the **Twitch tile** at the top right. In its menu, choose **Lurk-Mode** and enter the channel name.
+2. The tile turns orange (**Lurk-Mode · #channel**) and the panel shows **LURK · #channel** at the top.
+3. Back to your own chat: choose **My channel** in the same menu (only when you're logged in).
+
+The channel name is kept for next time. In Lurk mode you get the chat with emotes, reading pause, sound and vibration.
+Alerts and clips only work in your own channel. Live status and viewer count need a Twitch login.
+If you go live while you're in Lurk mode, Chitty Chat tells you ("You're live – you're reading #channel") but
+**doesn't switch** on its own.
 
 ## Notifications
 
@@ -218,7 +245,7 @@ The metrics warning is **off by default**. When switched on, it goes off when FP
 refresh rate for 5 seconds (at most every 30 s).
 
 **Tip:** In fast games your weapon hand vibrates all the time, so you may not feel a vibration there.
-Use a sound for the metrics warning, or put the metrics panel on your base hand.
+Use a sound for the metrics warning, or put the metrics panel on your chat hand.
 
 **Sound and your stream:** choose your headset as output. Then the sounds normally don't end up in your stream.
 
@@ -226,15 +253,14 @@ Use a sound for the metrics warning, or put the metrics panel on your base hand.
 
 | Setting | What it does |
 |---|---|
-| **Base hand** (left/right) | The hand the chat sits on. The other hand aims, scrolls and grabs. |
-| **Attach to** | Hand · Fixed in room · Docked to chat (metrics only) |
-| **Show panel** | Show palm · Check wrist · Always |
-| **Position** | Palm side / Wrist side – only shown with *Always* |
+| **Hand** (left/right) | The hand the panel sits on. The chat panel's hand also holds the palm buttons. The other hand aims, scrolls and grabs. |
+| **Position** | Palm · Wrist · Fixed in room · Docked to chat (metrics only) |
+| **Show panel** | Gesture · Always (panels fixed in the room are always visible) |
 | **Show delay** | How long you have to look before the panel appears |
 | **Angle tolerance** | Higher = more forgiving |
-| **Max. hand distance** | How close your hand has to be to your head |
-| **Timestamps** | Small time in front of every message (on by default) |
-| **Metrics: Hand** (left/right) | Hand for the metrics panel when it's on a hand |
+| **Clock / Timestamps** | Tab *Chat & Clips*: clock in the panel and a small time in front of every message (both on by default) |
+| **Time format** | Auto (like Windows) · 24 h · 12 h – for clock and timestamps |
+| **Colour scheme** | Tab *System*: Blue, Green, Pink or Yellow |
 | **Framedrops** (metrics) | Frames the game didn't deliver in time |
 | **Headroom** (metrics) | Time left per frame. Small or negative = the game is at its limit. |
 | **Default** (Position) | Puts chat and metrics panel back to their default spot and size (asks first) |
@@ -247,10 +273,11 @@ Use a sound for the metrics warning, or put the metrics panel on your base hand.
 | **No panels in one particular game** | The game may only use OpenVR, or its anti-cheat blocks the VR module (e.g. Forefront with Easy Anti-Cheat). |
 | **Chat disappeared in VR** | Chitty Chat must keep running. Closing it ends the chat in VR. |
 | **New version installed, nothing changed in the game** | Restart the game. The VR module is loaded when the game starts. |
-| **A button on the panel doesn't react** | Aim with the ray of your **other** hand and **hold** the trigger until the ring is full. |
+| **A button on the panel doesn't react** | Aim with the ray of your **other** hand, **look at the button** and pull the trigger. |
 | **A panel fixed in the room is out of sight** | Press **Re-pose** in the palm of your free hand – it brings the panel back in front of you. Or *Default*. |
 | **Panels sit crooked (controllers other than Quest)** | Use *Adjust in VR* to place them where you like. |
 | **Clip button: "You're offline"** | Clips only work while you're live on Twitch. |
+| **No clip button / no alerts** | You're in Lurk mode: they only work in your own channel. Switch back with **My channel** in the Twitch tile. |
 | **Clip button doesn't appear / asks for a login** | Switch it on in tab *Chat & Clips* and sign in to Twitch once more when asked. |
 | **The dot in the VR menu flickers or disappears** | Don't pull the window too close, aim from a bit of distance. Over the title bar and the corner the dot is hidden on purpose. |
 | **My hand seems to be behind the VR menu** | Normal: the window is always drawn on top of the game. |
@@ -280,7 +307,8 @@ Log files are in `%APPDATA%\ChittyChat\Logs\`.
 
 Chitty Chat only connects to:
 - **Twitch** for login, chat, alerts, live status, emote images and – only if you switch on the clip button –
-  creating clips (permission `clips:edit`)
+  creating clips (permission `clips:edit`). In **Lurk mode without login**, Chitty Chat only reads the public chat
+  of that channel, without any account.
 - **BTTV** (betterttv.net) and **7TV** (7tv.io / 7tv.app) to load the channel's extra emotes
 - **GitHub** for the update check and downloading updates
 
