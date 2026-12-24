@@ -191,7 +191,7 @@ and size (asks first).
 
 ### Panels off
 
-In the **VR Panel** tab you can switch the chat panel and the metrics panel off separately. If the chat panel is off,
+In the **VR Panels** tab you can switch the chat panel and the metrics panel off separately. If the chat panel is off,
 its sound and vibration go off too – the **Notifications** tab then offers to turn them on without a panel
 (notifications only). If both panels are off, only the gear is left in VR: show the palm of the chat panel's hand and
 it appears, so you can still open the VR menu.
@@ -269,7 +269,7 @@ Use a sound for the metrics warning, or put the metrics panel on your chat hand.
 
 | Problem | Solution |
 |---|---|
-| **No panels in VR** | The panels only appear **while a VR game is running**, not in the Meta Link home or menu. Only OpenXR games are supported. Is the VR module ON (tab System)? Are the panels switched on (tab VR Panel)? |
+| **No panels in VR** | The panels only appear **while a VR game is running**, not in the Meta Link home or menu. Only OpenXR games are supported. Is the VR module ON (tab System)? Are the panels switched on (tab VR Panels)? |
 | **No panels in one particular game** | The game may only use OpenVR, or its anti-cheat blocks the VR module (e.g. Forefront with Easy Anti-Cheat). |
 | **Chat disappeared in VR** | Chitty Chat must keep running. Closing it ends the chat in VR. |
 | **New version installed, nothing changed in the game** | Restart the game. The VR module is loaded when the game starts. |
@@ -283,7 +283,7 @@ Use a sound for the metrics warning, or put the metrics panel on your chat hand.
 | **My hand seems to be behind the VR menu** | Normal: the window is always drawn on top of the game. |
 | **Test vibration doesn't come** | The Link menu is open (Meta button). Vibration waits until it's closed. Vibration only works while a game with Chitty Chat is running. |
 | **Vibration too weak** | Check **Strength** (100 % is the maximum) or choose **Long**. If the game vibrates the same hand, it can drown ours out. |
-| **I don't notice the metrics warning** | It's off by default: switch it on in tab Notifications. Use the sound, or put the metrics panel on your base hand. |
+| **I don't notice the metrics warning** | It's off by default: switch it on in tab Notifications. Use the sound, or put the metrics panel on your chat hand. |
 | **SteamVR with your own controller bindings: can't grab or show the panel** | Add Chitty Chat's actions (grip, stick, trigger, vibration) to your binding. The default "Oculus Touch" binding works out of the box. |
 | **Meta Link menu open, controllers don't react** | Close it with the Meta button first. While it's open, the game (and Chitty Chat) can't use the controllers. |
 | **Windows warns during installation** | See [SmartScreen](#windows-protected-your-pc-smartscreen) above. |
