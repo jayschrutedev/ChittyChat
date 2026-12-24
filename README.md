@@ -119,7 +119,6 @@ install it over the old version.
 
 
 _ _ _ _ _
-
 ## User's guide
 
 The settings window has the tabs **VR Panels · Chat & Clips · Notifications · System · Help**.
