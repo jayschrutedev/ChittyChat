@@ -128,7 +128,7 @@ _ _ _ _ _
 
 **▶️ Prefer a video? [Watch the tutorial on YouTube](https://www.youtube.com/watch?v=EmDWifB9-XI)**
 
-The settings window has the tabs **VR Panels · Chat & Clips · Notifications · System · Help**.
+The settings window has the tabs **VR Panels · Chat & Clips · Notifications · Text-to-Speech · System · Help**.
 Everything in it is also available in VR through the VR menu.
 
 ### Where a panel sits: "Hand" and "Position"
