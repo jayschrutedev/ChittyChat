@@ -16,6 +16,8 @@ on Windows PCVR in OpenXR games. **Testers wanted!**
 **⬇️ [Download the latest version](https://github.com/jayschrutedev/ChittyChat/releases/latest)** (the green
 "Code" button only contains this page, not the program).
 
+**▶️ [Watch the video tutorial on YouTube](https://www.youtube.com/watch?v=EmDWifB9-XI)**
+
 
 **Chat, metrics and TTS – all inside VR in one tool**
 
@@ -123,6 +125,8 @@ install it over the old version.
 _ _ _ _ _
 
 ## User's guide
+
+**▶️ Prefer a video? [Watch the tutorial on YouTube](https://www.youtube.com/watch?v=EmDWifB9-XI)**
 
 The settings window has the tabs **VR Panels · Chat & Clips · Notifications · System · Help**.
 Everything in it is also available in VR through the VR menu.
